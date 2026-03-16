@@ -6,9 +6,12 @@ How to
 
 Prompt 1
 
-`Create an agent for doing security reviews...` 
+`Create an agent for doing security reviews` 
 
 `Create an agent to do Quality Assurance on a new feature. It should use Playwright to test if everything works when the implementation is done. Both the frontend and the backend needs to be running before running explorative tests with Playwright`
 
-Notes
-?
+
+
+```
+git checkout feat/agents
+```
